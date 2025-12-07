@@ -1,0 +1,16 @@
+
+from mmseg.registry import DATASETS
+from mmseg.datasets import BaseSegDataset
+
+@DATASETS.register_module()
+class FUSARMapDataset(BaseSegDataset):
+    METAINFO = dict(classes =['water', 'vegetation', 'other', 'road', 'buildings'],
+    palette =[(0,0,255), (0, 255, 0), (0, 0, 0), (255, 255, 0), (255, 0, 0)])
+   
+    def __init__(self, **kwargs):
+        super(FUSARMapDataset, self).__init__(
+            img_suffix='.tif',
+            seg_map_suffix='.tif',
+            # split=None,
+            reduce_zero_label=False,
+            **kwargs)
