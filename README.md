@@ -1,4 +1,4 @@
-<div>
+<div align="center">
   
 <h1><img src="images/CrossEarth-SAR.png" width="8%"> CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation</h1>
 
@@ -12,13 +12,13 @@
 
 <sup>∗</sup> Equal contribution, <sup>†</sup> Project lead, <sup>‡ </sup> Corresponding author 
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=Cuzyoung.CrossEarth&left_color=%2363C7E6&right_color=%23CEE75F">  <img src="https://img.shields.io/badge/Updating%3F-yes-green.svg">
-<img src="https://img.shields.io/github/stars/Cuzyoung/CrossEarth.svg?logo=github&label=Stars&color=white">
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Cuzyoung.CrossEarth-SAR&left_color=%2363C7E6&right_color=%23CEE75F">  <img src="https://img.shields.io/badge/Updating%3F-yes-green.svg">
+<img src="https://img.shields.io/github/stars/Cuzyoung/CrossEarth-SAR.svg?logo=github&label=Stars&color=white">
 
 <a href="https://cuzyoung.github.io/CrossEarth-Homepage/"><img src="https://img.shields.io/badge/🌍_Project_Page-E4F578?style=for-the-badge" style="width: 113px;"></a>
 <a href="https://huggingface.co/conquer997/CrossEarth-SAR/tree/main"> <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" style="width: 115px;"></a>
 
-
+</div>
 
 __This repository contains the official implementation of [CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation].__
 
@@ -94,10 +94,10 @@ __Benchmarks:__
     <table>
         <tr>
             <td align="center">
-                <img src="images/results.png" alt="dual resampler" height="350px">
+                <img src="images/results.png" alt="dual resampler" height="330px">
             </td>
             <td align="center">
-                <img src="images/radar.png" alt="cond gen" height="350px">
+                <img src="images/radar.png" alt="cond gen" height="330px">
             </td>
         </tr>
     </table>
