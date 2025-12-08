@@ -94,10 +94,10 @@ __Benchmarks:__
     <table>
         <tr>
             <td align="center">
-                <img src="images/results.png" alt="dual resampler" height="300px">
+                <img src="images/results.png" alt="dual resampler" height="350px">
             </td>
             <td align="center">
-                <img src="images/radar.png" alt="cond gen" height="300px">
+                <img src="images/radar.png" alt="cond gen" height="350px">
             </td>
         </tr>
     </table>
