@@ -188,7 +188,7 @@ python tools/test.py configs/CrossEarthSAR_dinov2/CrossEarthSAR_vv2RGB_VV2F.py .
 
 - [x] Release the paper on arXiv.
 - [x] Release the 22 SAR RSDG benchmarks.
-- [ ] Release the CrossEarth-SAR-200K dataset and Continuos Pre-training code.
+- [ ] Release the CrossEarth-SAR-200K dataset and Continous Pre-Training code.
 - [x] Release the benchmarks fine-tuning training and inference code.
 - [x] Release the model weights with configs.
 
