@@ -10,12 +10,12 @@
 
 <sup>7</sup> The University of Tokyo, <sup>8</sup> Sun Yat-sen University, <sup>9</sup> KU Leuven, <sup>10</sup> KTH
 
-<sup>∗</sup> Equal contribution, <sup>†</sup> Project lead, <sup>‡ </sup> Corresponding author 
+<sup>∗</sup> Equal Contribution, <sup>†</sup> Project Lead, <sup>‡ </sup> Corresponding Author 
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Cuzyoung.CrossEarth-SAR&left_color=%2363C7E6&right_color=%23CEE75F">  <img src="https://img.shields.io/badge/Updating%3F-yes-green.svg">
 <img src="https://img.shields.io/github/stars/Cuzyoung/CrossEarth-SAR.svg?logo=github&label=Stars&color=white">
 
-<a href="https://cuzyoung.github.io/CrossEarth-Homepage/"><img src="https://img.shields.io/badge/🌍_Project_Page-E4F578?style=for-the-badge" style="width: 113px;"></a>
+<a href="https://github.com/Cuzyoung/CrossEarth-SAR/"><img src="https://img.shields.io/badge/🌍_Project_Page-E4F578?style=for-the-badge" style="width: 113px;"></a>
 <a href="https://huggingface.co/conquer997/CrossEarth-SAR/tree/main"> <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" style="width: 115px;"></a>
 
 </div>
@@ -34,7 +34,7 @@ __This repository contains the official implementation of [CrossEarth-SAR: A SAR
 
 - [2025/12/07] We are releasing the benchmark collection. Click [here](https://pan.baidu.com/s/1Jhc3yoVkNOLYFezzNjplGg?pwd=CSAR) to get the datasets of benchmarks!
 - [2025/12/07] The checkpoints have been uploaded and you can access them in the [huggingface](https://huggingface.co/conquer997/CrossEarth-SAR) badges.
-- [2025/12/07] The training and inference code of 22 benchmarks is released at followings.
+- [2025/12/07] The [training](https://github.com/Cuzyoung/CrossEarth-SAR/tree/main#training-steps) and [inference](https://github.com/Cuzyoung/CrossEarth-SAR/tree/main#inference-steps) code of 22 benchmarks is released at followings.
 
 
 
@@ -188,8 +188,8 @@ python tools/test.py configs/CrossEarthSAR_dinov2/CrossEarthSAR_vv2RGB_VV2F.py .
 
 - [x] Release the paper on arXiv.
 - [x] Release the 22 SAR RSDG benchmarks.
-- [ ] Release the CrossEarth-SAR-200K dataset and CPT training code.
-- [x] Release the benchmarks training and inference code.
+- [ ] Release the CrossEarth-SAR-200K dataset and Continuos Pre-training code.
+- [x] Release the benchmarks fine-tuning training and inference code.
 - [x] Release the model weights with configs.
 
 # Citation
