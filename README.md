@@ -2,7 +2,7 @@
   
 <h1><img src="images/CrossEarth-SAR.png" width="8%"> CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation</h1>
 
-[Ziqi Ye](https://scholar.google.com/citations?hl=zh-CN&user=GA0gV5cAAAAJ)<sup>1, 2 ∗</sup>, [Ziyang Gong](https://scholar.google.com/citations?user=cWip8QgAAAAJ&hl=zh-CN&oi=ao)<sup>3 ∗ † </sup>, [Ning Liao]()<sup>3 ∗</sup>, [Xiaoxing Hu](https://scholar.google.com/citations?user=zBM8_XkAAAAJ&hl=zh-CN&oi=ao)<sup>4</sup>, [Di Wang](https://scholar.google.com/citations?user=3fThjewAAAAJ&hl=zh-CN&oi=sra)<sup>5, 6</sup>, [Hongruixuan Chen](https://scholar.google.com/citations?user=XOk4Cf0AAAAJ&hl=zh-CN&oi=ao)<sup>7</sup>, Chen Huang<sup>8</sup>, 
+[Ziqi Ye](https://scholar.google.com/citations?hl=zh-CN&user=GA0gV5cAAAAJ)<sup>1, 2 ∗</sup>, [Ziyang Gong](https://scholar.google.com/citations?user=cWip8QgAAAAJ&hl=zh-CN&oi=ao)<sup>3 ∗ † </sup>, [Ning Liao]()<sup>3 ∗</sup>, [Xiaoxing Hu](https://scholar.google.com/citations?user=zBM8_XkAAAAJ&hl=zh-CN&oi=ao)<sup>4</sup>, [Di Wang](https://scholar.google.com/citations?user=3fThjewAAAAJ&hl=zh-CN&oi=sra)<sup>5, 6</sup>, [Hongruixuan Chen](https://scholar.google.com/citations?user=XOk4Cf0AAAAJ&hl=zh-CN&oi=ao)<sup>7</sup>, Chen Huang<sup>8</sup>, Yiguo He<sup>3</sup>, 
 
 [Yuru Jia](https://scholar.google.com/citations?user=62c9GI0AAAAJ&hl=zh-CN&oi=ao)<sup>9, 10</sup>, Xiaoxing Wang<sup>3</sup>, Yuan Cheng<sup>3</sup>, [Haipeng Wang](https://scholar.google.com/citations?hl=zh-CN&user=Uvrkb7EAAAAJ)<sup>1 ‡</sup>, [Xue Yang](https://scholar.google.com/citations?hl=zh-CN&user=2xTlvV0AAAAJ)<sup>3 ‡</sup>, [Junchi Yan](https://scholar.google.com/citations?hl=zh-CN&user=ga230VoAAAAJ)<sup>3, 2 ‡</sup>
 
@@ -17,8 +17,8 @@
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Cuzyoung.CrossEarth-SAR&left_color=%2363C7E6&right_color=%23CEE75F">  <img src="https://img.shields.io/badge/Updating%3F-yes-green.svg">
 <img src="https://img.shields.io/github/stars/Cuzyoung/CrossEarth-SAR.svg?logo=github&label=Stars&color=white">
 
-<a href="https://github.com/Cuzyoung/CrossEarth-SAR/"><img src="https://img.shields.io/badge/🌍_Project_Page-E4F578?style=for-the-badge" style="width: 113px;"></a>
-<a href="https://huggingface.co/conquer997/CrossEarth-SAR/tree/main"> <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" style="width: 115px;"></a>
+<a href="https://crossearth.cn/"><img src="https://img.shields.io/badge/🌍_Project_Page-E4F578?style=for-the-badge" style="width: 113px;"></a>
+<a href="https://huggingface.co/conquer997/CrossEarth-SAR"> <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" style="width: 115px;"></a>
 
 </div>
 
@@ -183,15 +183,15 @@ python tools/test.py configs/CrossEarthSAR_dinov2/CrossEarthSAR_vv2RGB_VV2F.py .
 |- |C(i)2R| [Unseen_Region_Ci2R.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_Ci2R.pth) | [CrossEarthSAR_imgy2RGB_Ci2R.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_imgy2RGB_Ci2R.py) |
 |-|R2C(i)| [Unseen_Region_R2Ci.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_R2Ci.pth) |[CrossEarthSAR_RGB2imgy_R2Ci.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_RGB2imgy_R2Ci.py) |
 |Unseen Region and Polarization  |F2A| [Unseen_Region_F2A.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_F2A.pth) | [CrossEarthSAR_fusar_sar2airpolsar_F2A.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_sar2airpolsar_F2A.py) |
-|-|A2F| [Unseen_Region_A2F.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_A2F.pth) | [CrossEarthSAR_fusar_airpolsar2sar_A2F.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_airpolsar2sar_A2F.py) |
-|Unseen Region and Platform  |O2D|[Unseen_Region_O2D.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_O2D.pth) | [CrossEarthSAR_dfc252ddhr_O2D.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_dfc252ddhr_O2D.py) |
-|-  |D2O| [Unseen_Region_D2O.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_D2O.pth) | [CrossEarthSAR_ddhr2dfc25_D2O.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_ddhr2dfc25_D2O.py) |
-|Unseen Region and Microwave Band  |S2A| [Unseen_Region_S2A.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_S2A.pth) | [CrossEarthSAR_sarbud_sar2airpolsar_S2A.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_sarbud_sar2airpolsar_S2A.py) |
-|-  |A2S| [Unseen_Region_A2S.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_A2S.pth) | [CrossEarthSAR_sarbud_airpolsar2sar_A2S.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_sarbud_airpolsar2sar_A2S.py) |
-|Unseen Region, Polarization and Microwave Band  |D2F|[Unseen_Region_D2F.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_D2F.pth) | [CrossEarthSAR_fusar_ddhr2sar_D2F.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_ddhr2sar_D2F.py) |
-|-  |F2D| [Unseen_Region_F2D.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_F2D.pth) | [CrossEarthSAR_fusar_sar2ddhr_F2D.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_sar2ddhr_F2D.py) |
-|Unseen Region, Platform and Microwave Band  |W2D| [Unseen_Region_W2D.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_W2D.pth) | [CrossEarthSAR_whu2ddhr_W2D.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_whu2ddhr_W2D.py) |
-|-  |D2W| [Unseen_Region_D2W.pth](https://huggingface.co/conquer997/CrossEarth-SAR/blob/main/Unseen_Region_D2W.pth) | [CrossEarthSAR_ddhr2whu_D2W.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_ddhr2whu_D2W.py) |
+|-|A2F| [Unseen_Region_A2F.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_fusar_airpolsar2sar_A2F.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_airpolsar2sar_A2F.py) |
+|Unseen Region and Platform  |O2D|[Unseen_Region_O2D.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_dfc252ddhr_O2D.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_dfc252ddhr_O2D.py) |
+|-  |D2O| [Unseen_Region_D2O.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_ddhr2dfc25_D2O.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_ddhr2dfc25_D2O.py) |
+|Unseen Region and Microwave Band  |S2A| [Unseen_Region_S2A.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_sarbud_sar2airpolsar_S2A.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_sarbud_sar2airpolsar_S2A.py) |
+|-  |A2S| [Unseen_Region_A2S.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_sarbud_airpolsar2sar_A2S.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_sarbud_airpolsar2sar_A2S.py) |
+|Unseen Region, Polarization and Microwave Band  |D2F|[Unseen_Region_D2F.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_fusar_ddhr2sar_D2F.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_ddhr2sar_D2F.py) |
+|-  |F2D| [Unseen_Region_F2D.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_fusar_sar2ddhr_F2D.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_fusar_sar2ddhr_F2D.py) |
+|Unseen Region, Platform and Microwave Band  |W2D| [Unseen_Region_W2D.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_whu2ddhr_W2D.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_whu2ddhr_W2D.py) |
+|-  |D2W| [Unseen_Region_D2W.pth](https://huggingface.co/conquer997/CrossEarth-SAR/tree/main) | [CrossEarthSAR_ddhr2whu_D2W.py](https://github.com/Cuzyoung/CrossEarth-SAR/blob/main/configs/CrossEarthSAR_dinov2/CrossEarthSAR_ddhr2whu_D2W.py) |
 
 ## Todo List
 
@@ -206,17 +206,24 @@ python tools/test.py configs/CrossEarthSAR_dinov2/CrossEarthSAR_vv2RGB_VV2F.py .
 If you find CrossEarth-SAR helpful, please consider giving this repo a ⭐ and citing:
 
 ```
+@article{gong2025crossearth,
+  title={Crossearth: Geospatial vision foundation model for domain generalizable remote sensing semantic segmentation},
+  author={Gong, Ziyang and Wei, Zhixiang and Wang, Di and Hu, Xiaoxing and Ma, Xianzheng and Chen, Hongruixuan and Jia, Yuru and Deng, Yupeng and Ji, Zhenming and Zhu, Xiangwei and others},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2025},
+  publisher={IEEE}
+}
 @article{hu2025earth,
-  title={Earth-Adapter: Bridge the Geospatial Domain Gaps with Mixture of Frequency Adaptation},
-  author={Hu, Xiaoxing and Gong, Ziyang and Wang, Yupei and Jia, Yuru and Luo, Gen and Yang, Xue},
+  title={Earth-adapter: Bridge the geospatial domain gaps with mixture of frequency adaptation},
+  author={Hu, Xiaoxing and Gong, Ziyang and Wang, Yupei and Jia, Yuru and Lin, Fei and Gao, Dexiang and An, Ke and Han, Jianhong and Sun, Zhuoran and Luo, Gen and others},
   journal={arXiv preprint arXiv:2504.06220},
   year={2025}
 }
-@article{gong2024crossearth,
-  title={Crossearth: Geospatial vision foundation model for domain generalizable remote sensing semantic segmentation},
-  author={Gong, Ziyang and Wei, Zhixiang and Wang, Di and Ma, Xianzheng and Chen, Hongruixuan and Jia, Yuru and Deng, Yupeng and Ji, Zhenming and Zhu, Xiangwei and Yokoya, Naoto and others},
-  journal={arXiv preprint arXiv:2410.22629},
-  year={2024}
+@article{cao2025crossearth,
+  title={CrossEarth-Gate: Fisher-Guided Adaptive Tuning Engine for Efficient Adaptation of Cross-Domain Remote Sensing Semantic Segmentation},
+  author={Cao, Shilei and Gong, Ziyang and Lin, Hehai and Liu, Yang and Cheng, Jiashun and Hu, Xiaoxing and Liang, Haoyuan and Li, Guowen and Qin, Chengwei and Cheng, Hong and others},
+  journal={arXiv preprint arXiv:2511.20302},
+  year={2025}
 }
 ```
 
