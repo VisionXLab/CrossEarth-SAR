@@ -15,7 +15,7 @@
 <sup>∗</sup> Equal Contribution, <sup>†</sup> Project Lead, <sup>‡ </sup> Corresponding Author 
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Cuzyoung.CrossEarth-SAR&left_color=%2363C7E6&right_color=%23CEE75F">  <img src="https://img.shields.io/badge/Updating%3F-yes-green.svg">
-<img src="https://img.shields.io/github/stars/Cuzyoung/CrossEarth-SAR.svg?logo=github&label=Stars&color=white">
+<img src="https://img.shields.io/github/stars/VisionXLab/CrossEarth-SAR.svg?logo=github&label=Stars&color=white">
 
 <a href="https://crossearth.cn/"><img src="https://img.shields.io/badge/🌍_Project_Page-E4F578?style=for-the-badge" style="width: 113px;"></a>
 <a href="https://huggingface.co/conquer997/CrossEarth-SAR"> <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge" style="width: 115px;"></a>
