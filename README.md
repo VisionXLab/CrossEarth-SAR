@@ -14,6 +14,8 @@
 
 <sup>∗</sup> Equal Contribution, <sup>†</sup> Project Lead, <sup>‡ </sup> Corresponding Author 
 
+
+<a href="https://arxiv.org/abs/2603.12008"><img src="https://img.shields.io/badge/arXiv-2603.12008-brown.svg?logo=arxiv&logoColor=white"></a> 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Cuzyoung.CrossEarth-SAR&left_color=%2363C7E6&right_color=%23CEE75F">  <img src="https://img.shields.io/badge/Updating%3F-yes-green.svg">
 <img src="https://img.shields.io/github/stars/VisionXLab/CrossEarth-SAR.svg?logo=github&label=Stars&color=white">
 
@@ -32,6 +34,8 @@ __This repository contains the official implementation of [CrossEarth-SAR: A SAR
 
 # 🔥🔥🔥 News
 
+- [2026/03/12] We have established the CrossEarth series website at [crossearth.cn](https://crossearth.cn/). Please visit and browse through the other excellent papers in this series.
+- [2026/03/12] We just release the arxiv paper of CrossEarth-SAR. You can access CrossEarth-SAR at [here](https://arxiv.org/abs/2603.12008).
 - [2025/12/07] We are releasing the benchmark collection. Click [here](https://pan.baidu.com/s/1Jhc3yoVkNOLYFezzNjplGg?pwd=CSAR) to get the datasets of benchmarks!
 - [2025/12/07] The checkpoints have been uploaded and you can access them in the [huggingface](https://huggingface.co/conquer997/CrossEarth-SAR) badges.
 - [2025/12/07] The [training](https://github.com/Cuzyoung/CrossEarth-SAR/tree/main#training-steps) and [inference](https://github.com/Cuzyoung/CrossEarth-SAR/tree/main#inference-steps) code of 22 benchmarks is released at followings.
@@ -206,6 +210,12 @@ python tools/test.py configs/CrossEarthSAR_dinov2/CrossEarthSAR_vv2RGB_VV2F.py .
 If you find CrossEarth-SAR helpful, please consider giving this repo a ⭐ and citing:
 
 ```
+@article{ye2026crossearth,
+  title={CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation},
+  author={Ye, Ziqi and Gong, Ziyang and Liao, Ning and Hu, Xiaoxing and Wang, Di and Chen, Hongruixuan and Huang, Chen and He, Yiguo and Jia, Yuru and Wang, Xiaoxing and others},
+  journal={arXiv preprint arXiv:2603.12008},
+  year={2026}
+}
 @article{gong2025crossearth,
   title={Crossearth: Geospatial vision foundation model for domain generalizable remote sensing semantic segmentation},
   author={Gong, Ziyang and Wei, Zhixiang and Wang, Di and Hu, Xiaoxing and Ma, Xianzheng and Chen, Hongruixuan and Jia, Yuru and Deng, Yupeng and Ji, Zhenming and Zhu, Xiangwei and others},
